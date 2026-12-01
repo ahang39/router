@@ -1,7 +1,5 @@
 *
+!.gitignore
+!README.md
 !all.txt
 !latest.csv
-!README.md
-!.gitignore
-!shadowrocket-custom-direct.list
-!shadowrocket-custom-proxy.list
